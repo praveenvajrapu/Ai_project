@@ -1,0 +1,26 @@
+{
+    "model_type": "RandomForestClassifier",
+    "feature_count": 126,
+    "classes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+    ],
+    "confidence_threshold": 0.8,
+    "feature_extraction_version": "1.0",
+    "dataset_total_samples": 1320,
+    "train_samples": 880,
+    "test_samples": 440,
+    "test_accuracy": 0.8568181818181818,
+    "test_f1_macro": 0.8556016816832468,
+    "test_f1_weighted": 0.8556016816832468,
+    "trained_timestamp": "2026-11-21 22:23:23"
+}

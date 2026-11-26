@@ -1,0 +1,18 @@
+{
+    "root_folder": "C:/Users/prave/OneDrive/Desktop/Ai_project/SampleFolders",
+    "confidence_threshold": 0.65,
+    "hold_seconds": 0.5,
+    "hold_frames": 5,
+    "max_hands": 2,
+    "camera_index": 0,
+    "model_path": "gesture_model.pkl",
+    "auto_open": true,
+    "auto_open_delay": 0.08,
+    "swipe_min_distance": 0.06,
+    "swipe_cooldown": 0.35,
+    "zoom_sensitivity": 2.8,
+    "pan_sensitivity": 950.0,
+    "gesture_cooldown": 0.4,
+    "neutral_release_time": 0.15,
+    "fullscreen_on_open": false
+}
